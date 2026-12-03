@@ -53,7 +53,7 @@ Five pivot table analyses were created to answer key inventory management questi
 
 ## Interactive Dashboard
 
-An Excel dashboard was created to present the analysis visually. Two interactive slicers, Warehouse and Status, were added to allow users to filter the dashboard and explore inventory performance.
+An Excel dashboard was created to present the analysis visually. Four interactive slicers were incorporated, allowing users to filter the dashboard and explore inventory performance based on Warehouse, Status, Location, and Last Restocked.
 ![Supply Chain Inventory Dashboard](Dashboard.png)
 
 ## Key Insights
